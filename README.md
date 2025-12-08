@@ -1,5 +1,5 @@
 <div align="center">
-  <h1 style="font-weight: 800; font-size: 28px;">
+  <h1 style="font-weight: 800; font-size: 32px;">
     William Silva - Data Analyst &  Data Engineer
   </h1>
   <h3>Analytics • BI • Python Development • Cloud & Data Engineering Foundations</h3>
